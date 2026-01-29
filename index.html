@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Puslitbang Polresta Yka</title>
+  
+  <!-- Bagian yang diubah: Menggunakan gambar badge Polresta Yogyakarta -->
+  <link rel="icon" href="https://z-cdn-media.chatglm.cn/files/c19e2675-8eba-47a4-886f-1bf28a5b95ed.jpg?auth_key=1869701004-1f608df8f555404baf7914b9daa3de03-0-39fa5278f0d45b50e71157432bf5aa39" />
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #eee;
+      overflow: hidden; /* Mencegah scroll ganda */
+    }
+
+    .iframe-container {
+      width: 100%;
+      height: 100dvh; /* Menggunakan dvh agar pas di mobile browser */
+      overflow: hidden;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="iframe-container">
+    <iframe
+      id="app"
+      src="https://script.google.com/macros/s/AKfycbzngBbzk7jOJLRSgRWpbo7NJ4hGWbF1V9BdyF0d3KosBgDuoXO9zePKe4h7rX66KP2s/exec"
+      scrolling="yes"
+      allowfullscreen="true"
+      webkitallowfullscreen="true"
+      mozallowfullscreen="true"
+      allow="fullscreen; camera; microphone; display-capture; geolocation;">
+    </iframe>
+  </div>
+</body>
+</html>
